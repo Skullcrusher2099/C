@@ -1,0 +1,165 @@
+2026-07-29 13:24:15,994 [INFO] Agent ready | Standard: BS6 Petrol PUC
+2026-07-29 19:56:27,019 [INFO] Agent ready | Standard: BS6 Petrol PUC
+2026-07-29 19:58:41,686 [INFO] ──────────────────────────────────────────────────
+2026-07-29 19:58:41,729 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 19:58:42,929 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 19:58:42,959 [INFO] Saved as record #1 → ..\output\pollution_database.xlsx
+2026-07-29 19:59:04,719 [INFO] ──────────────────────────────────────────────────
+2026-07-29 19:59:04,724 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 19:59:04,875 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 19:59:04,884 [INFO] Saved as record #2 → ..\output\pollution_database.xlsx
+2026-07-29 19:59:27,826 [INFO] ──────────────────────────────────────────────────
+2026-07-29 19:59:27,828 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 19:59:27,969 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 19:59:27,973 [INFO] Saved as record #3 → ..\output\pollution_database.xlsx
+2026-07-29 19:59:50,950 [INFO] ──────────────────────────────────────────────────
+2026-07-29 19:59:50,965 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 19:59:51,155 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 19:59:51,179 [INFO] Saved as record #4 → ..\output\pollution_database.xlsx
+2026-07-29 20:00:14,021 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:00:14,021 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:00:14,110 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:00:14,110 [INFO] Saved as record #5 → ..\output\pollution_database.xlsx
+2026-07-29 20:00:37,154 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:00:37,180 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:00:37,375 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:00:37,420 [INFO] Saved as record #6 → ..\output\pollution_database.xlsx
+2026-07-29 20:01:00,248 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:01:00,258 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:01:00,431 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:01:00,444 [INFO] Saved as record #7 → ..\output\pollution_database.xlsx
+2026-07-29 20:01:23,335 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:01:23,338 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:01:23,457 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:01:23,462 [INFO] Saved as record #8 → ..\output\pollution_database.xlsx
+2026-07-29 20:01:46,423 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:01:46,436 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:01:46,716 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:01:46,728 [INFO] Saved as record #9 → ..\output\pollution_database.xlsx
+2026-07-29 20:02:09,536 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:02:09,545 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:02:09,634 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:02:32,622 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:02:32,638 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:02:32,717 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:02:55,726 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:02:55,731 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:02:55,755 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:03:18,820 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:03:18,820 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:03:18,828 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:03:41,920 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:03:41,921 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:03:41,928 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:04:05,031 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:04:05,032 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:04:05,280 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:04:28,122 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:04:28,126 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:04:28,145 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:04:51,281 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:04:51,282 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:04:51,298 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:05:14,380 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:05:14,380 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:05:14,387 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:05:37,482 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:05:37,482 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:05:37,498 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:06:00,583 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:06:00,584 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:06:00,607 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:06:23,683 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:06:23,683 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:06:23,699 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:06:46,782 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:06:46,783 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:06:46,800 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:07:09,882 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:07:09,882 [INFO] Car: UNKNOWN | CO: 150 ppm | AQI: 220
+2026-07-29 20:07:09,891 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:08:49,962 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:08:49,963 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:08:49,968 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:10:29,143 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:10:29,144 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:10:29,153 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:10:52,186 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:10:52,187 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:10:52,214 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:11:15,222 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:11:15,222 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:11:15,229 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:13:14,820 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:13:14,821 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:13:14,826 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-29 20:13:37,860 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:13:37,860 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:13:37,927 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:13:37,927 [INFO] Saved as record #29 → ..\output\pollution_database.xlsx
+2026-07-29 20:14:00,960 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:14:00,960 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:14:01,013 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:14:01,013 [INFO] Saved as record #30 → ..\output\pollution_database.xlsx
+2026-07-29 20:14:24,005 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:14:24,005 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:14:24,061 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:14:24,061 [INFO] Saved as record #31 → ..\output\pollution_database.xlsx
+2026-07-29 20:14:47,040 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:14:47,041 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:14:47,082 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:14:47,082 [INFO] Saved as record #32 → ..\output\pollution_database.xlsx
+2026-07-29 20:15:10,084 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:15:10,094 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:15:10,469 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:15:10,563 [INFO] Saved as record #33 → ..\output\pollution_database.xlsx
+2026-07-29 20:15:33,122 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:15:33,122 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:15:33,166 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:15:33,167 [INFO] Saved as record #34 → ..\output\pollution_database.xlsx
+2026-07-29 20:15:56,224 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:15:56,243 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:15:56,625 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:15:56,646 [INFO] Saved as record #35 → ..\output\pollution_database.xlsx
+2026-07-29 20:16:19,262 [INFO] ──────────────────────────────────────────────────
+2026-07-29 20:16:19,270 [INFO] Car: UNKNOWN | CO: 400 ppm | AQI: 220
+2026-07-29 20:16:19,462 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-29 20:16:19,475 [INFO] Saved as record #36 → ..\output\pollution_database.xlsx
+2026-07-30 09:19:51,193 [WARNING] 14:C1:9F:51:F8:1D: unhandled services changed event
+2026-07-30 09:25:24,411 [INFO] ──────────────────────────────────────────────────
+2026-07-30 09:25:24,413 [INFO] Car: GAYBOY69 | CO: 150 ppm | AQI: 100
+2026-07-30 09:25:24,449 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-30 09:44:55,081 [INFO] ──────────────────────────────────────────────────
+2026-07-30 09:44:55,122 [INFO] Car: MR25GA1234 | CO: 150 ppm | AQI: 100
+2026-07-30 09:44:55,246 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-30 09:44:55,247 [INFO] Saved as record #38 → ..\output\pollution_database.xlsx
+2026-07-30 10:26:58,605 [WARNING] 14:C1:9F:51:F8:1D: unhandled services changed event
+2026-07-30 15:11:49,489 [INFO] Loaded 38 existing records
+2026-07-30 15:11:49,491 [INFO] Agent ready | Standard: BS6 Petrol PUC
+2026-07-30 16:29:53,050 [INFO] Loaded 38 existing records
+2026-07-30 16:29:53,052 [INFO] Agent ready | Standard: BS6 Petrol PUC
+2026-07-30 16:30:59,375 [INFO] Loaded 38 existing records
+2026-07-30 16:30:59,375 [INFO] Agent ready | Standard: BS6 Petrol PUC
+2026-07-30 16:31:17,442 [INFO] ──────────────────────────────────────────────────
+2026-07-30 16:31:17,443 [INFO] Car: MR25GA1234 | CO: 150 ppm | AQI: 100
+2026-07-30 16:31:17,556 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-30 16:31:17,557 [INFO] Saved as record #39 → ..\output\pollution_database.xlsx
+2026-07-30 16:42:09,094 [WARNING] 14:C1:9F:51:F8:1D: unhandled services changed event
+2026-07-30 18:02:17,091 [INFO] Loaded 39 existing records
+2026-07-30 18:02:17,094 [INFO] Agent ready | Standard: BS6 Petrol PUC
+2026-07-30 18:02:45,430 [INFO] ──────────────────────────────────────────────────
+2026-07-30 18:02:45,431 [INFO] Car: MR25GA1234 | CO: 150 ppm | AQI: 100
+2026-07-30 18:02:45,579 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-30 18:02:45,579 [INFO] Saved as record #40 → ..\output\pollution_database.xlsx
+2026-07-30 18:24:45,456 [INFO] ──────────────────────────────────────────────────
+2026-07-30 18:24:45,457 [INFO] Car: DL1CV2012 | CO: 150 ppm | AQI: 100
+2026-07-30 18:24:45,544 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-30 18:24:45,544 [INFO] Saved as record #41 → ..\output\pollution_database.xlsx
+2026-07-30 18:32:59,209 [INFO] ──────────────────────────────────────────────────
+2026-07-30 18:32:59,211 [INFO] Car: 12345678 | CO: 150 ppm | AQI: 100
+2026-07-30 18:32:59,241 [ERROR] Error processing packet: [Errno 13] Permission denied: '..\\output\\pollution_database.xlsx'
+2026-07-30 18:37:47,147 [INFO] ──────────────────────────────────────────────────
+2026-07-30 18:37:47,148 [INFO] Car: 12345678 | CO: 150 ppm | AQI: 100
+2026-07-30 18:37:47,300 [INFO] Saved → ..\output\pollution_database.xlsx
+2026-07-30 18:37:47,300 [INFO] Saved as record #43 → ..\output\pollution_database.xlsx
+2026-07-30 18:39:58,269 [WARNING] 14:C1:9F:51:F8:1D: unhandled services changed event

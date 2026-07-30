@@ -1,0 +1,9 @@
+2026-07-30 11:45:42,038 [INFO] Testing Tesseract connection...
+2026-07-30 11:45:43,498 [INFO] Tesseract ready — version 5.5.3.20260724
+2026-07-30 11:45:43,505 [INFO] Agent ready | Standard: BS6 Petrol PUC
+2026-07-30 11:45:43,580 [INFO] Loaded 38 existing records
+2026-07-30 11:45:43,677 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.242.253:5000
+2026-07-30 11:45:43,678 [INFO] [33mPress CTRL+C to quit[0m
